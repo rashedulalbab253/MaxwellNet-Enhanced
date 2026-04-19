@@ -1,0 +1,18 @@
+Mon, 20 Apr 2026 03:41:01 train_maxwellnet.py[line:27] INFO training examples/test_enhanced
+Mon, 20 Apr 2026 03:41:01 train_maxwellnet.py[line:45] INFO Experiment description: 
+Enhanced MaxwellNet with modern architecture improvements. Uses residual UNet with SiLU activation, attention gates, FiLM conditioning, AdamW optimizer with cosine annealing, and physics-informed auxiliary losses. All new features are backward-compatible and configurable.
+Mon, 20 Apr 2026 03:41:01 train_maxwellnet.py[line:47] INFO Training with cpu
+Mon, 20 Apr 2026 03:41:02 train_maxwellnet.py[line:63] INFO Number of network parameters: 6078577
+Mon, 20 Apr 2026 03:41:02 train_maxwellnet.py[line:65] DEBUG {'depth': 6, 'filter': 16, 'norm': 'weight', 'up_mode': 'upconv', 'backbone': 'unet', 'residual': True, 'activation': 'silu', 'attention': True, 'film_conditioning': True}
+Mon, 20 Apr 2026 03:41:02 train_maxwellnet.py[line:66] DEBUG {'wavelength': 1, 'dpl': 20, 'Nx': 160, 'Nz': 192, 'pml_thickness': 30, 'symmetry_x': True, 'mode': 'te', 'high_order': 'fourth'}
+Mon, 20 Apr 2026 03:41:08 train_maxwellnet.py[line:74] INFO Using AdamW optimizer with lr=0.0005, weight_decay=0.0001
+Mon, 20 Apr 2026 03:41:08 train_maxwellnet.py[line:84] INFO Using CosineAnnealingWarmRestarts scheduler with T_0=5000
+Mon, 20 Apr 2026 03:41:08 train_maxwellnet.py[line:116] INFO Energy conservation loss weight: 0.01
+Mon, 20 Apr 2026 03:41:08 train_maxwellnet.py[line:118] INFO Field smoothness loss weight: 0.001
+Mon, 20 Apr 2026 03:41:08 train_maxwellnet.py[line:126] INFO Early stopping enabled with patience=10000
+Mon, 20 Apr 2026 03:41:08 train_maxwellnet.py[line:135] INFO Train Dataset length: 1
+Mon, 20 Apr 2026 03:41:08 train_maxwellnet.py[line:162] INFO Training start
+Mon, 20 Apr 2026 03:41:10 train_maxwellnet.py[line:169] INFO [Train] 1 epoch. Loss: 537.49133
+Mon, 20 Apr 2026 03:41:10 train_maxwellnet.py[line:200] INFO Checkpoint saved at 1 epoch.
+Mon, 20 Apr 2026 03:41:12 train_maxwellnet.py[line:169] INFO [Train] 2 epoch. Loss: 454.61456
+Mon, 20 Apr 2026 03:41:12 train_maxwellnet.py[line:200] INFO Checkpoint saved at 2 epoch.
